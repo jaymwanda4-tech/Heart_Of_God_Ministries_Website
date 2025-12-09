@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact & Prayer — HOGM</title>
+  <link rel="icon" href="assets/icons/favicon.ico" />
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+  <header>
+  <div class="container header-content">
+      <div class="logo-container">
+        <img src="images/logo.jpg" alt="Logo" class="logo">
+        <span class="logo-text">HOGM</span>
+  <div data-include="components/header.html"></div>
+</header>
+  <main>
+    <section class="card container" aria-label="Contact">
+      <h2>Contact & Prayer Requests</h2>
+      <p>Your message is confidential. We’ll reach out with support and prayer.</p>
+
+      <form id="contact-form" aria-label="Contact form">
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required />
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required />
+        </div>
+        <div class="form-row">
+          <label for="topic">Topic</label>
+          <select id="topic" name="topic" required>
+            <option value="">Select a topic</option>
+            <option value="prayer">Prayer</option>
+            <option value="counsel">Counsel</option>
+            <option value="support">Support services</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+        </div>
+        <button type="submit" class="cta-button">Send</button>
+      </form>
+    </section>
+  </main>
+  <div data-include="components/footer.html"></div>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/form.js"></script>
+</body>
+</html>
